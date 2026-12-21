@@ -1,0 +1,10 @@
+name: ara3335
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circles Explorer — explores circles term by term: nth term, running sum, average and what comes next (ARA 3335, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3335:
+    main: src/main.cr
